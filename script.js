@@ -24,3 +24,26 @@ if (menuToggle && navigation) {
         }
     });
 }
+
+document.querySelectorAll('[data-modal-open]').forEach((trigger) => {
+    const modalId = trigger.getAttribute('data-modal-open');
+    const modal = modalId ? document.getElementById(modalId) : null;
+
+    if (!(modal instanceof HTMLDialogElement)) {
+        throw new Error(`Missing legal modal: ${modalId}`);
+    }
+
+    trigger.addEventListener('click', () => modal.showModal());
+});
+
+document.querySelectorAll('.legal-modal').forEach((modal) => {
+    modal.querySelectorAll('[data-modal-close]').forEach((button) => {
+        button.addEventListener('click', () => modal.close());
+    });
+
+    modal.addEventListener('click', (event) => {
+        if (event.target === modal) {
+            modal.close();
+        }
+    });
+});

@@ -1314,6 +1314,19 @@ h2 em {
     color: var(--forest);
 }
 
+.contact-card__email {
+    display: block;
+    width: fit-content;
+    margin-top: 8px;
+    color: #65736a;
+    font-size: 10px;
+}
+
+.contact-card__email:hover {
+    color: var(--forest);
+    text-decoration: underline;
+}
+
 .contact-card__divider {
     height: 1px;
     margin: 22px 0 15px;
@@ -1377,6 +1390,20 @@ h2 em {
     color: rgba(255, 255, 255, 0.7);
 }
 
+.footer__links button {
+    padding: 0;
+    color: rgba(255, 255, 255, 0.7);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+.footer__links a:hover,
+.footer__links button:hover {
+    color: white;
+}
+
 .footer__phone {
     color: var(--lime);
     font-size: 11px;
@@ -1405,6 +1432,103 @@ h2 em {
     max-width: 600px;
     margin: 0;
     text-align: right;
+}
+
+.legal-modal {
+    width: min(680px, calc(100vw - 32px));
+    max-width: 100vw;
+    max-height: min(86vh, 820px);
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    color: var(--ink);
+    background: var(--cream);
+    border: 1px solid rgba(27, 48, 41, 0.14);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+}
+
+.legal-modal::backdrop {
+    background: rgba(12, 31, 25, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.legal-modal__header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 28px 18px;
+    border-bottom: 1px solid var(--line);
+}
+
+.legal-modal__header .eyebrow {
+    margin-bottom: 8px;
+}
+
+.legal-modal__header h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    letter-spacing: -0.05em;
+}
+
+.legal-modal__close {
+    display: grid;
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    place-items: center;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 23px;
+    line-height: 1;
+}
+
+.legal-modal__body {
+    max-height: min(62vh, 590px);
+    padding: 22px 28px 27px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    color: #56665c;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.legal-modal__body h3 {
+    margin: 24px 0 7px;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 14px;
+}
+
+.legal-modal__body p {
+    margin-bottom: 12px;
+}
+
+.legal-modal__body a {
+    color: var(--forest);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.legal-modal__notice {
+    padding: 10px 12px;
+    color: #695333;
+    background: #f0e7ce;
+    border-left: 3px solid #c97e5c;
+    font-size: 11px;
+}
+
+.legal-modal__footer {
+    display: flex;
+    justify-content: end;
+    padding: 13px 28px 18px;
+    border-top: 1px solid var(--line);
+}
+
+.legal-modal__footer .button {
+    min-height: 40px;
 }
 
 @media (max-width: 900px) {
@@ -1883,6 +2007,25 @@ h2 em {
 
     .footer__bottom p {
         text-align: left;
+    }
+
+    .legal-modal {
+        width: calc(100vw - 24px);
+        max-height: 90vh;
+    }
+
+    .legal-modal__header {
+        padding: 19px 18px 14px;
+    }
+
+    .legal-modal__body {
+        max-height: 65vh;
+        padding: 17px 18px 22px;
+        font-size: 11px;
+    }
+
+    .legal-modal__footer {
+        padding: 11px 18px 15px;
     }
 }
 
