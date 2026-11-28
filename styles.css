@@ -119,54 +119,20 @@ summary:focus-visible {
 }
 
 .nav-wrap {
-    min-height: 82px;
+    min-height: 108px;
     justify-content: space-between;
 }
 
 .brand {
-    gap: 10px;
     width: max-content;
+    flex: 0 0 auto;
 }
 
-.brand__mark {
-    display: grid;
-    width: 38px;
-    height: 42px;
-    place-items: center;
-}
-
-.brand__mark svg {
-    width: 33px;
-    stroke: var(--forest);
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 1.4;
-}
-
-.brand__mark circle {
-    fill: var(--lime-dark);
-    stroke: var(--forest);
-    stroke-width: 1.1;
-}
-
-.brand__words {
-    display: grid;
-    line-height: 1.15;
-    letter-spacing: 0.17em;
-}
-
-.brand__words strong {
-    font-family: var(--display);
-    font-size: 15px;
-    font-weight: 800;
-}
-
-.brand__words span {
-    margin-top: 4px;
-    color: #64746b;
-    font-size: 8px;
-    font-weight: 700;
-    letter-spacing: 0.2em;
+.brand__logo {
+    display: block;
+    width: auto;
+    height: 100px;
+    object-fit: contain;
 }
 
 .nav {
@@ -1385,28 +1351,20 @@ h2 em {
 
 .footer__top {
     display: flex;
-    min-height: 102px;
+    min-height: 110px;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.brand--footer .brand__mark svg {
-    stroke: var(--lime);
+.brand--footer {
+    padding: 5px;
+    background: white;
 }
 
-.brand--footer .brand__mark circle {
-    fill: var(--lime);
-    stroke: var(--forest);
-}
-
-.brand--footer .brand__words strong {
-    color: white;
-}
-
-.brand--footer .brand__words span {
-    color: rgba(255, 255, 255, 0.54);
+.brand--footer .brand__logo {
+    height: 88px;
 }
 
 .footer__links {
@@ -1535,7 +1493,15 @@ h2 em {
     }
 
     .nav-wrap {
-        min-height: 71px;
+        min-height: 89px;
+    }
+
+    .brand__logo {
+        height: 82px;
+    }
+
+    .brand--footer .brand__logo {
+        height: 76px;
     }
 
     .menu-toggle {

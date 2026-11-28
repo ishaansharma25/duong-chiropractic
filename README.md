@@ -1,6 +1,6 @@
 # Duong Chiropractic Website
 
-An original, responsive static website concept for Duong Chiropractic in Dublin, California. It uses original copy and CSS illustrations rather than reproducing another site's text, testimonials, or page design. The supplied clinic portrait is included in `assets/dr_duong.jpeg`.
+An original, responsive static website concept for Duong Chiropractic in Dublin, California. It uses original copy and CSS illustrations rather than reproducing another site's text, testimonials, or page design. The supplied clinic portrait and logo are included in `assets/`.
 
 ## Run locally
 
