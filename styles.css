@@ -1404,6 +1404,10 @@ h2 em {
     color: white;
 }
 
+.footer__links a:hover {
+    color: white;
+}
+
 .footer__phone {
     color: var(--lime);
     font-size: 11px;
@@ -1510,14 +1514,6 @@ h2 em {
     color: var(--forest);
     text-decoration: underline;
     text-underline-offset: 2px;
-}
-
-.legal-modal__notice {
-    padding: 10px 12px;
-    color: #695333;
-    background: #f0e7ce;
-    border-left: 3px solid #c97e5c;
-    font-size: 11px;
 }
 
 .legal-modal__footer {
